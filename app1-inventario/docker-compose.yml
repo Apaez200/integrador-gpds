@@ -1,0 +1,35 @@
+# StockPyme - one compose file for both environments (test / prod).
+# DEPLOY_ENV and every secret come from the Jenkins credential "app1-<env>-env" (see .env.example).
+# No `ports:` here on purpose: containers are only reachable through the reverse proxy
+# over the private network app1_<env>_net (created by infra/docker-compose.yml).
+services:
+  api:
+    build: ./backend
+    image: app1-api:${DEPLOY_ENV}
+    container_name: app1-${DEPLOY_ENV}-api
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      DB_HOST: mysql
+      DB_PORT: "3306"
+      DB_NAME: ${DB_NAME}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      JWT_SECRET: ${JWT_SECRET}
+      SUPERADMIN_EMAIL: ${SUPERADMIN_EMAIL}
+      SUPERADMIN_PASSWORD: ${SUPERADMIN_PASSWORD}
+    networks: [net]
+
+  front:
+    build: ./frontend
+    image: app1-front:${DEPLOY_ENV}
+    container_name: app1-${DEPLOY_ENV}-front
+    restart: unless-stopped
+    depends_on: [api]
+    networks: [net]
+
+networks:
+  net:
+    external: true
+    name: app1_${DEPLOY_ENV}_net

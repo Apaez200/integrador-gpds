@@ -1,0 +1,8 @@
+node_modules/
+.env
+!.env.example
+infra/.secrets/
+infra/data/
+*.pem
+docs/build/
+.DS_Store

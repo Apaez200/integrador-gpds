@@ -1,0 +1,8 @@
+* text=auto
+*.sh text eol=lf
+*.yml text eol=lf
+Jenkinsfile text eol=lf
+*.groovy text eol=lf
+*.conf text eol=lf
+*.inc text eol=lf
+*.png binary

@@ -1,0 +1,22 @@
+{
+  "name": "StockPyme",
+  "statuses": [
+    "disponible",
+    "agotado",
+    "descontinuado"
+  ],
+  "seedCatalog": [
+    [
+      "Abarrotes",
+      "Productos de despensa"
+    ],
+    [
+      "Bebidas",
+      "Refrescos, agua y jugos"
+    ],
+    [
+      "Limpieza",
+      "Artículos de limpieza"
+    ]
+  ]
+}

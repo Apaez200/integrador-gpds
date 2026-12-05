@@ -1,0 +1,23 @@
+{
+  "name": "CitaFácil",
+  "statuses": [
+    "pendiente",
+    "confirmada",
+    "completada",
+    "cancelada"
+  ],
+  "seedCatalog": [
+    [
+      "Consulta general",
+      "Revisión de 30 minutos"
+    ],
+    [
+      "Limpieza dental",
+      "Profilaxis completa"
+    ],
+    [
+      "Corte y peinado",
+      "Servicio de estética"
+    ]
+  ]
+}

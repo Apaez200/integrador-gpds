@@ -1,0 +1,22 @@
+{
+  "name": "LibroLoop",
+  "statuses": [
+    "prestado",
+    "devuelto",
+    "retrasado"
+  ],
+  "seedCatalog": [
+    [
+      "Novela",
+      "Ficción narrativa"
+    ],
+    [
+      "Ciencia",
+      "Divulgación científica"
+    ],
+    [
+      "Historia",
+      "Historia universal y de México"
+    ]
+  ]
+}
