@@ -16,7 +16,7 @@ TEMPLATE = Path(__file__).resolve().parent / "template"
 
 APPS = [
     {
-        "n": 1, "dir": "app1-inventario", "name": "StockPyme", "color": "#2563eb",
+        "n": 1, "dir": "app1-inventario", "name": "Sckeler", "color": "#2563eb",
         "tagline": "Inventario simple para tiendas pequeñas",
         "userRole": "Empleado",
         "labels": {
